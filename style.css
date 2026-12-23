@@ -1,0 +1,17 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Ubuntu,"Segoe UI",Arial,sans-serif;background:#052a63;color:#fff;line-height:1.6}
+header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding:1rem 5%;background:#031c44}
+.logo{font-size:1.4rem;font-weight:700;color:#fff;text-decoration:none}
+.logo span,h1{color:#fff200}
+nav a{color:#fff;text-decoration:none;margin-right:1.2rem}
+nav a:hover{color:#4fa9ff}
+main{max-width:1100px;margin:auto;padding:0 1rem}
+.hero,.about{text-align:center;padding:2.5rem 0}
+h1{font-size:clamp(2rem,6vw,3rem)}
+.hero p{max-width:40rem;margin:auto}
+.animated-banner iframe{display:block;width:100%;aspect-ratio:4096/1535;border:0;border-radius:12px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;padding-top:2.5rem}
+.tips article{background:#fff;color:#052a63;padding:1.25rem;border-radius:12px;border-top:6px solid #4fa9ff}
+.tips h2{font-size:1.15rem}
+footer{text-align:center;padding:1.5rem;background:#031c44;font-size:.85rem}
